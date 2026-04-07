@@ -1,0 +1,7 @@
+{
+  "_comment": "Эти настройки применяются через CDP (Chrome DevTools Protocol) в localStorage приложения",
+  "preferredLanguage": "ru",
+  "dictationKey": "GLOBE",
+  "activationMode": "push",
+  "onboardingCompleted": "true"
+}
